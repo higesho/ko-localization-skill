@@ -5,7 +5,7 @@ description: Step-by-step guide for building Korean (ko-KR, 한국어) translati
 
 # Korean Game Localization Patch Skill
 
-A guide for turning English PC games into Korean with a patch. It was derived from a skill written after localizing about 100 games into Japanese: the engine-level techniques (finding text, injecting it, testing, releasing) carry over directly, and so does most of the double-byte and font work, since Japanese and Korean share those problems. Encodings, fonts, line breaking, grammar and register were rewritten for Korean. Game titles in parentheses name the game where a technique or lesson came from; use them as leads when you meet a similar engine.
+A guide for turning English PC games into Korean with a patch. It was derived from a skill written after localizing about 250 games into Japanese: the engine-level techniques (finding text, injecting it, testing, releasing) carry over directly, and so does most of the double-byte and font work, since Japanese and Korean share those problems. Encodings, fonts, line breaking, grammar and register were rewritten for Korean. Game titles in parentheses name the game where a technique or lesson came from; use them as leads when you meet a similar engine.
 
 ## Rules
 
@@ -83,6 +83,7 @@ Details live in references/. Read only what the current stage needs.
 Share one glossary across a series.
 
 ### 5. Testing
+- **Acceptance evidence**: 0 untranslated strings, 0 format-check errors, 0 mismatches between the drawn-text log and the translation, 100% of the lines read in the bilingual review, and source/target pictures of the main screens side by side. For anything left over, write the count and the reason.
 - Test builds get a unique window title, input through shared memory, and a drawn-text log (drawn.txt).
 - Capture the screen from the back buffer or the SDL surface.
 - Read drawn text at full size and compare it with the translation: look for boxes or "?" in place of syllables, wrong particles after names, words broken across lines, clipped glyphs, truncation and overflow.
